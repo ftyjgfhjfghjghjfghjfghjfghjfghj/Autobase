@@ -27,9 +27,7 @@ Autobase/
 │           ├── icon.png                 # Іконка застосунку
 │           ├── image.png                # Зображення персонажа
 │           └── schema.sql               # Схема бази даних
-├── releases/                           
-├── └── Autobase-1.0.0-Windows-x64.zip   # Перша версія проєкту
 ├── .gitignore
 ├── pom.xml                              # Конфігурація Maven
 └── README.md                            # Опис проєкту
-```# Autobase
+```
